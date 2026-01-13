@@ -1,0 +1,160 @@
+.nuestro-cafe {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #2b2b2b;
+}
+
+/* HERO */
+.cafe-hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31")
+    center / cover no-repeat;
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+}
+
+.cafe-hero-content {
+  color: white;
+  max-width: 560px;
+  margin-left: 80px;
+}
+
+.cafe-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.cafe-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 28px;
+}
+
+/* SECCIONES */
+.cafe-section {
+  padding: 90px 20px;
+}
+
+.cafe-light {
+  background-color: #f7f7f7;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.cafe-section h2 {
+  font-size: 2.3rem;
+  color: #1e3932;
+  margin-bottom: 24px;
+}
+
+.cafe-section p {
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+/* ORIGEN */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.section-img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.text-block p + p {
+  margin-top: 14px;
+}
+
+/* PROCESO */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.process-card {
+  background: white;
+  border-radius: 18px;
+  padding: 40px 28px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.process-card .icon {
+  font-size: 2rem;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.process-card h3 {
+  margin-bottom: 12px;
+  color: #1e3932;
+}
+
+/* CTA */
+.cafe-cta {
+  background-color: #f3f3f3;
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.cta-box {
+  background: #1e3932;
+  color: white;
+  padding: 60px 50px;
+  border-radius: 22px;
+  text-align: center;
+  max-width: 680px;
+  width: 100%;
+}
+
+.cta-box h2 {
+  margin-bottom: 14px;
+}
+
+.cta-box p {
+  margin-bottom: 28px;
+  font-size: 1.05rem;
+}
+
+/* BOTONES */
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: #006241;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: white;
+  color: #006241;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .cafe-hero-content {
+    margin-left: 0;
+    padding: 0 20px;
+  }
+}

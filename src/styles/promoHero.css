@@ -1,0 +1,51 @@
+.promo-hero {
+  padding: 60px 0;
+}
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.promo-text h2 {
+  font-size: 36px;
+  color: #1e3932;
+}
+
+.promo-text p {
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.promo-text button {
+  padding: 12px 28px;
+  border-radius: 20px;
+  border: none;
+  background-color: #006241;
+  color: white;
+  cursor: pointer;
+}
+
+.promo-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 20px;
+  background-color: #006241;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  .promo-grid {
+    grid-template-columns: 1fr;
+  }
+}

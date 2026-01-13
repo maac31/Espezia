@@ -1,0 +1,178 @@
+.developer-page {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e3932;
+}
+
+.developer-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.developer-photo {
+  width: 250px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.developer-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.developer-info h1 {
+  font-size: 2.8rem;
+  margin-bottom: 8px;
+}
+
+.developer-info h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #0f3d2e;
+}
+
+.developer-info p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.developer-contact {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* espacio entre cada enlace */
+  font-size: 1.1rem;
+  margin: 40px auto;
+  max-width: 400px; /* ancho limitado para que no se vea largo */
+  text-align: center;
+}
+
+.developer-contact p {
+  margin: 0;
+}
+
+.developer-contact a {
+  color: #1e3932;
+  font-weight: 600;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.developer-contact a::after {
+  content: "";
+  display: block;
+  width: 0%;
+  height: 2px;
+  background: #0f3d2e;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+}
+
+.developer-contact a:hover::after {
+  width: 100%; /* subrayado animado al pasar el mouse */
+}
+
+.developer-contact a:hover {
+  color: #0f3d2e;
+}
+
+.developer-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.developer-gallery img {
+  width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.developer-gallery img:hover {
+  transform: translateY(-5px) scale(1.05);
+}
+
+.developer-thanks {
+  margin-top: 60px;
+  margin-bottom: 30px; /* espacio debajo del mensaje */
+  padding: 30px;
+  background-color: #e0f2e9; /* un verde suave */
+  border-left: 5px solid #1e3932;
+  border-radius: 12px;
+  font-style: italic;
+  color: #0f3d2e;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.developer-thanks strong {
+  font-weight: 700;
+  color: #1e3932;
+}
+
+.developer-examples {
+  margin: 40px 0; /* espacio arriba y abajo */
+  padding: 20px;
+  background-color: #f0f7f3;
+  border-radius: 12px;
+}
+
+.developer-examples h3 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+  color: #1e3932;
+}
+
+.developer-examples ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.developer-examples ul li {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+/* Nueva sección: Mi historia como desarrollador */
+.developer-story {
+  margin: 40px 0;
+  padding: 25px 20px;
+  background-color: #f0f7f3; /* mismo estilo que examples */
+  border-radius: 12px;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.developer-story h3 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+  color: #1e3932;
+}
+
+.developer-story p {
+  margin-bottom: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .developer-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .developer-photo {
+    width: 200px;
+  }
+}

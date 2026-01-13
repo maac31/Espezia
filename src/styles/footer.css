@@ -1,0 +1,89 @@
+.footer {
+  background-color: #1e3932;
+  color: #ffffff;
+  padding-top: 60px;
+  margin-top: 80px;
+}
+
+/* GRID PRINCIPAL */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 60px;
+  padding-bottom: 40px;
+}
+
+/* Marca */
+.footer-brand h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #d4e9e2;
+  max-width: 320px;
+}
+
+/* Links */
+.footer-links h4,
+.footer-legal h4 {
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+.footer-links ul,
+.footer-legal ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li,
+.footer-legal li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #d4e9e2;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover {
+  color: #ffffff;
+}
+
+/* Barra inferior */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 20px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #d4e9e2;
+}
+
+.footer-dev {
+  margin-top: 6px;
+}
+
+.footer-dev span {
+  font-weight: 500;
+  color: #ffffff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer-brand p {
+    margin: 0 auto;
+  }
+}

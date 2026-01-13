@@ -1,0 +1,76 @@
+.vermas-hero {
+  background-color: #1e3932;
+  color: white;
+  padding: 80px 0;
+}
+
+.vermas-hero h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.vermas-hero p {
+  font-size: 18px;
+  max-width: 600px;
+}
+
+.vermas-content {
+  padding: 80px 0;
+}
+
+.vermas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.vermas-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.vermas-text p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.vermas-image img {
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.vermas-cta {
+  background-color: #f1f8f6;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.vermas-cta h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.vermas-btn {
+  display: inline-block;
+  padding: 12px 32px;
+  background-color: #006241;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .vermas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vermas-hero h1 {
+    font-size: 36px;
+  }
+}

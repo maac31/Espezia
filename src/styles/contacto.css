@@ -1,0 +1,77 @@
+.contacto-page {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HERO */
+.contacto-hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93")
+      center / cover no-repeat;
+  min-height: 45vh;
+  display: flex;
+  align-items: center;
+}
+
+.contacto-hero-content {
+  color: white;
+  max-width: 600px;
+  margin-left: 80px;
+  padding: 0 20px;
+}
+
+.contacto-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.contacto-hero p {
+  font-size: 1.2rem;
+}
+
+/* CONTENIDO */
+.contacto-section {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.contacto-whatsapp h2 {
+  color: #1e3932;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+}
+
+.contacto-whatsapp p {
+  max-width: 520px;
+  margin: 0 auto 40px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* BOTÓN WHATSAPP */
+.btn-whatsapp {
+  display: inline-block;
+  background-color: #25d366;
+  color: white;
+  padding: 16px 36px;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contacto-hero-content {
+    margin-left: 0;
+  }
+
+  .contacto-hero h1 {
+    font-size: 2.4rem;
+  }
+}
