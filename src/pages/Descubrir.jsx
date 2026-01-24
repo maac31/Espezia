@@ -8,7 +8,6 @@ function Descubrir() {
 
   return (
     <section className="descubrir-page">
-      {/* HERO */}
       <header className="descubrir-hero">
         <div className="descubrir-hero-content">
           <h1>Descubrir</h1>
@@ -19,7 +18,6 @@ function Descubrir() {
         </div>
       </header>
 
-      {/* CONTENIDO */}
       <section className="descubrir-section">
         <div className="container descubrir-grid">
 

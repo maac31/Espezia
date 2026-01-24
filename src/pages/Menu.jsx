@@ -29,9 +29,7 @@ function Menu() {
     (item) => item.category === category
   );
 
-  /* ==========================
-     ENVÍO FINAL A WHATSAPP
-  ========================== */
+  
   const sendWhatsApp = () => {
     if (cart.length === 0) return;
 
@@ -59,7 +57,6 @@ function Menu() {
 
   return (
     <main className="menu">
-      {/* HERO */}
       <section className="menu-hero">
         <div className="container">
           <h1>Menú</h1>
@@ -67,7 +64,6 @@ function Menu() {
         </div>
       </section>
 
-      {/* CATEGORÍAS */}
       <section className="menu-categories">
         <div className="container categories-list">
           {["bebidas", "comida", "cafe"].map((cat) => (
@@ -82,9 +78,7 @@ function Menu() {
         </div>
       </section>
 
-      {/* LAYOUT PRINCIPAL */}
       <section className="menu-layout container">
-        {/* PRODUCTOS */}
         <div className="menu-products">
           <div className="products-grid">
             {filtered.map((item) => (
@@ -109,7 +103,6 @@ function Menu() {
           </div>
         </div>
 
-        {/* 🛒 CARRITO DESKTOP */}
         <aside className="cart-sidebar">
           <h3>🛒 Tu pedido</h3>
 
@@ -175,7 +168,6 @@ function Menu() {
         </aside>
       </section>
 
-      {/* BOTÓN FLOTANTE MOBILE */}
       <button
         className="floating-cart-btn"
         onClick={() => setShowCartMobile(true)}

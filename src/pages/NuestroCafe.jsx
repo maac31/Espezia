@@ -8,7 +8,6 @@ function NuestroCafe() {
 
   return (
     <section className="nuestro-cafe">
-      {/* HERO */}
       <header className="cafe-hero">
         <div className="cafe-hero-content">
           <h1>Nuestro Café</h1>
@@ -22,7 +21,6 @@ function NuestroCafe() {
         </div>
       </header>
 
-      {/* ORIGEN */}
       <section id="origen" className="cafe-section">
         <div className="container split">
           <div className="text-block">
@@ -46,7 +44,6 @@ function NuestroCafe() {
         </div>
       </section>
 
-      {/* PROCESO */}
       <section className="cafe-section cafe-light">
         <div className="container">
           <h2>Proceso artesanal</h2>
@@ -82,7 +79,6 @@ function NuestroCafe() {
         </div>
       </section>
 
-      {/* CTA */}
       <section className="cafe-cta">
         <div className="cta-box">
           <h2>Vive la experiencia del café colombiano</h2>

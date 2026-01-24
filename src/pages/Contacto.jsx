@@ -14,7 +14,6 @@ function Contacto() {
 
   return (
     <section className="contacto-page">
-      {/* HERO */}
       <header className="contacto-hero">
         <div className="contacto-hero-content">
           <h1>Contáctanos</h1>
@@ -25,7 +24,6 @@ function Contacto() {
         </div>
       </header>
 
-      {/* WHATSAPP */}
       <section className="contacto-section">
         <div className="container contacto-whatsapp">
           <h2>Atención directa por WhatsApp</h2>

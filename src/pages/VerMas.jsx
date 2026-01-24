@@ -29,7 +29,6 @@ function VerMas() {
         </div>
       </section>
 
-      {/* CONTENIDO */}
       <section className="vermas-content reveal">
         <div className="container vermas-grid">
           <div className="vermas-text">
@@ -52,7 +51,6 @@ function VerMas() {
         </div>
       </section>
 
-      {/* CTA */}
       <section className="vermas-cta reveal">
         <div className="container">
           <h2>Descubre nuestras historias</h2>
